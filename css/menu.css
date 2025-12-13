@@ -1,59 +1,63 @@
-*{
-    z-index: 9999;
+/************************************Général-Menu-Burger*************************************/
+/*Superposé le menu-burger par dessus tout*/
+* {
+    z-index: 999;
 }
 
-.entete__nav{
+.entete__nav {
     position: fixed;
-    top:5px;
-    right:20px;
-    width : 400px;
-    /* 2rem = 2*14px  */
+    top: 5px;
+    right: 20px;
+    width: clamp(200px, 30vw, 400px);
     font-size: 2rem;
     background-color: rgb(226, 226, 118);
-    padding:10px;
-    
+    padding: 10px;
+
 }
 
 .entete__nav a {
     text-decoration: none;
-    padding:10px;
+    padding: 10px;
 
 }
-.entete__nav a:hover{
-       background-color: rgb(223, 145, 19); 
-       color:rgb(98, 205, 32)
+
+.entete__nav a:hover {
+    background-color: rgb(223, 145, 19);
+    color: rgb(98, 205, 32)
 }
 
-.navigation{ 
+.navigation {
     position: fixed;
-    transform: translateX(1000%); 
-    transition: transform 0.5s cubic-bezier(0.075, 0.82, 0.165, 1) ;
+    transform: translateX(1500%);
+    transition: transform 0.5s cubic-bezier(0.075, 0.82, 0.165, 1);
 }
 
-.navigation, #chk-burger {
- position: fixed;
- top: 40px;
- right: 10px;
- background-color: rgba(255, 255, 255, 0);
- padding: 10px;
+.navigation,
+#chk-burger {
+    position: fixed;
+    top: 40px;
+    right: 10px;
+    background-color: rgba(255, 255, 255, 0);
+    padding: 10px;
 
 }
 
 #chk-burger {
     display: none;
 }
+
 .navigation__bouton {
-    position : fixed;
+    position: fixed;
     top: 10px;
     right: 10px;
 }
 
-#chk-burger:checked ~ .navigation {
+#chk-burger:checked~.navigation {
     display: block;
     transform: translateX(0);
 }
 
-.navigation a{
+.navigation a {
     display: block;
     color: #ffffff;
     background-color: #515151;
