@@ -1,6 +1,6 @@
 Projet dinosaures
 
-Projet final en programmation web consistant à créer un site Internet à thème libre. J’ai choisi le thème des dinosaures.
+Projet final en première session de développement web à la technique d'intégration multimédia du collège de Maisonneuve consistant à créer un site Internet à thème libre. J’ai choisi le thème des dinosaures.
 
 Le site est monopage et utilise un menu burger pour naviguer à travers des liens internes. Un overflow: hidden a également été mis en place afin d’empêcher le défilement sur ordinateur. Le projet a été principalement réalisé en HTML, CSS et un peu de JavaScript.
 
