@@ -8,6 +8,7 @@
   <link rel="stylesheet" href="css/normalize.css">
   <link rel="stylesheet" href="css/menu.css">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/recette.css">
   <link rel="icon" href="images/rex.jpg">
   <script src="js/main.js" defer></script>
 
@@ -18,8 +19,13 @@
     href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Science+Gothic:wght@100..900&display=swap"
     rel="stylesheet">
 
-</head>
+    <!-- DynaPuff et Montserrat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DynaPuff:wght@400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 
+</head>
+<!-- /////////////////////////////////////////////////////////////Menu///////////////// -->
 <body>
   <div>
     <header class="entete centre">
@@ -37,12 +43,22 @@
           <a href="#galerieImages">Galerie Images</a>
           <a href="#galerieVideos">Galerie Vidéos</a>
           <a href="#inscription">Inscription</a>
+          <a href="#recette">Recettes</a>
           <a href="#pied">Pied de Page</a>
         </nav>
     </header>
   </div>
   <div>
-
+<!-- ///////////////////////////////////////////////////////////Menu Acceuil//////////// -->
+ <div>
+  <header class="menu__acceuil">
+  <label for="checkbox"></label>
+  <input type="checkbox" name="" id="maison">
+  <a href="#"><img src="https://s2.svgbox.net/hero-solid.svg?ic=home&color=purple" width="32" height="
+    32"></a>
+</header>
+ </div>
+<!-- ///////////////////////////////////////////////////////////Acceuil////////////// -->
     <section id="un" class="un centre">
       <h1>Le Tyrannosaurus Rex</h1>
       <li class="li-01">Le Roi des Lézards Tyran</li>
@@ -61,6 +77,8 @@
   <div>
 
   </div>
+
+  <!-- ///////////////////////////////////////////////////////////Articles/////////////////////// -->
   <div>
     <section id="trois" class="trois centre">
       <h1>Périodes Préhistoriques</h1>
@@ -123,6 +141,8 @@
 
     </section>
   </div>
+
+  <!-- ////////////////////////////////////////////////////Tableau//////////////////// -->
   <div>
     <section id="quatre" class="quatre centre">
       <h1>PLUS DE DINOSAURES!</h1>
@@ -206,7 +226,7 @@
       </table>
     </section>
   </div>
-
+<!-- ///////////////////////////////////////////////////Galerie Image///////////////////////////// -->
   <section id="galerieImages" class="galerieImages centre">
     <h1>Galerie d'Images</h1>
 
@@ -298,7 +318,7 @@
 
     </div>
   </section>
-
+<!-- //////////////////////////////////////////////////////Galerie Videos////////////////////// -->
   <div>
     <section id="galerieVideos" class="galerieVideos centre">
       <h1>Galerie Vidéos</h1>
@@ -344,7 +364,7 @@
     </section>
   </div>
 
-
+<!-- ///////////////////////////////////////////////////////////Inscription///////////////////////////////////// -->
   <div>
     <section id="inscription" class="inscription centre">
       <h1>Inscription</h1>
@@ -383,7 +403,142 @@
       </form>
     </section>
 
-
+<!-- /////////////////////////////////////////////////////////////////////////  Recettes//////////////////// -->
+<div class="global">
+  <section class="centre" id="recette">
+    <h1>Recettes indiennes</h1>
+    <article class="recette">
+      <div class="recette__div">
+        <h2>Ingrédients</h2>
+        <ol>
+          <li>500 g d'épinards frais (ou 300 g d'épinards surgelés)</li>
+          <li>1 oignon moyen émincé</li>
+          <li>2 gousses d'ail hachées</li>
+          <li>1 petit morceau de gingembre (1 c. à café râpé)</li>
+          <li>2 c. à soupe d'huile (ou ghee)</li>
+          <li>
+            1 tomate coupée en dés (ou 3 c. à soupe de tomates concassées)
+          </li>
+          <li>1 c. à café de curry en poudre</li>
+          <li>½ c. à café de curcuma</li>
+          <li>½ c. à café de cumin moulu</li>
+          <li>½ c. à café de coriandre moulue</li>
+          <li>Une pincée de piment (facultatif)</li>
+          <li>100 ml de lait de coco ou 2 c. à soupe de crème</li>
+          <li>Sel, poivre</li>
+          <li>Un peu de jus de citron (optionnel)</li>
+        </ol>
+      </div>
+      <div class="recette__div">
+        <h2>Préparation</h2>
+        <ol>
+          <li>
+            <strong>Préparer les épinards</strong> - Rince les épinards, enlève
+            les grosses tiges et hache-les légèrement. Si tu utilises des
+            épinards surgelés, fais-les simplement décongeler.
+          </li>
+          <li>
+            <strong>Faire revenir la base aromatique</strong> - Dans une poêle,
+            chauffe l'huile. Ajoute l'oignon et fais-le revenir jusqu'à ce qu'il
+            soit doré. Incorpore l'ail et le gingembre, cuis 1 minute.
+          </li>
+          <li>
+            <strong>Ajouter les épices</strong> Ajoute le curry, le curcuma, le
+            cumin, la coriandre et le piment. Fais griller les épices 30
+            secondes pour libérer les arômes.
+          </li>
+          <li>
+            <strong>Ajouter tomates et épinards</strong> - Mets les tomates et
+            cuis 2 minutes. Ajoute les épinards, mélange et laisse cuire 5
+            minutes.
+          </li>
+          <li>
+            <strong>Crémer le curry</strong> - Verse le lait de coco ou la
+            crème. Laisse réduire à feu doux 3 à 5 minutes. Ajuste le sel, le
+            poivre et ajoute un filet de jus de citron si tu veux un goût plus
+            frais.
+          </li>
+        </ol>
+      </div>
+      <div class="recette__image">
+        <figure class="recette__figure">
+          <img src="images/recettes/epinards-indien.webp" class="recette__img" />
+          <figcaption class="recette__figcaption">
+            Épinards à l'indienne
+          </figcaption>
+        </figure>
+      </div>
+    </article>
+    <article class="recette">
+      <div class="recette__div">
+        <h2>Ingrédients</h2>
+        <h3>Base aux épinards</h3>
+        <ol>
+          <li>500 g d'épinards frais (ou 300 g surgelés)</li>
+          <li>1 oignon moyen, haché finement</li>
+          <li>2 gousses d'ail, hachées</li>
+          <li>1 c. à café de gingembre frais râpé</li>
+          <li>2 c. à soupe d'huile ou de ghee</li>
+          <li>1 tomate moyenne (ou 3 c. à soupe de tomates concassées)</li>
+          <li>1 c. à café de cumin moulu</li>
+          <li>1 c. à café de coriandre moulue</li>
+          <li>½ c. à café de curcuma</li>
+          <li>1 c. à café de garam masala</li>
+          <li>½ c. à café de piment (facultatif)</li>
+          <li>Sel au goût</li>
+        </ol>
+        <h3>Fromage</h3>
+        <ol>
+          <li>200 à 250 g de paneer (ou halloumi doux en remplacement)</li>
+          <li>
+            2 à 3 c. à soupe de crème (ou lait de coco pour version sans
+            produits laitiers)
+          </li>
+        </ol>
+      </div>
+      <div class="recette__div">
+        <h2>Préparation</h2>
+        <ol>
+          <li>Blanchir les épinards (clé pour la couleur)</li>
+          <li>Porte une casserole d'eau à ébullition.</li>
+          <li>Ajoute les épinards 30 à 45 secondes.</li>
+          <li>Égoutte-les et plonge-les immédiatement dans de l'eau froide.</li>
+          <li>Mixe-les pour obtenir une purée lisse.</li>
+          <li>Préparer le paneer</li>
+          <li>Coupe le paneer en cubes.</li>
+          <li>
+            Optionnel mais traditionnel : fais-les dorer légèrement dans un peu
+            d'huile. Réserve.
+          </li>
+          <li>Base aromatique</li>
+          <li>Dans une poêle, chauffe l'huile ou le ghee.</li>
+          <li>
+            Ajoute l'oignon, fais-le revenir jusqu'à ce qu'il soit bien doré.
+          </li>
+          <li>Ajoute ail et gingembre, cuis 1 minute.</li>
+          <li>Épices et tomate</li>
+          <li>Incorpore cumin, coriandre, curcuma, piment.</li>
+          <li>
+            Ajoute la tomate et laisse cuire jusqu'à obtenir une pâte épaisse.
+          </li>
+          <li>Assemblage</li>
+          <li>Verse la purée d'épinards.</li>
+          <li>Laisse mijoter 5 minutes à feu doux.</li>
+          <li>Ajoute le paneer et la crème.</li>
+          <li>Termine avec le garam masala.</li>
+          <li>Ajuste le sel.</li>
+        </ol>
+      </div>
+      <div class="recette__image">
+        <figure class="recette__figure">
+          <img class="recette__img" src="images/recettes/palak-paner.jpg" />
+          <figcaption class="recette__figcaption">Palak paneer</figcaption>
+        </figure>
+      </div>
+    </article>
+  </section>
+</div>
+<!-- //////////////////////////////////////////////////////////Pied///////////////////// -->
     <section id="pied" class="pied centre">
       <div class="bas">
         <h1>Pied</h1>

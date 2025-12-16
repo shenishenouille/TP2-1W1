@@ -11,7 +11,7 @@ html {
 body {
   margin: 0;
   padding: 0;
-  overflow: hidden;
+  /* overflow: hidden; */
 }
 
 h1,
@@ -84,7 +84,7 @@ body>div:nth-of-type(8) {
 
 /***************************************************Hero-Page/Accueil*******************************************/
 .un {
-  height: 100vh;
+  min-height: 100vh;
   background-image: url(../images/rex.jpg);
   background-size: cover;
   background-position: center;
@@ -172,9 +172,10 @@ body>div:nth-of-type(8) {
   padding: 20px;
   object-fit: contain;
   flex-shrink: 1;
+  min-height: 100vh;
 }
 
-article {
+#trois article {
   display: flex;
   align-items: center;
   gap: 20px;
@@ -182,7 +183,7 @@ article {
   font-size: 1vw;
 }
 
-article *:not(figcaption):hover {
+  #trois article *:not(figcaption):hover {
   transform: scale(1.07);
 }
 
@@ -240,6 +241,7 @@ article figcaption {
   background-color: rgba(255, 255, 255, 0.8);
   height: 80vh;
   font-size: 2vw;
+  min-height: 100vh;
 }
 
 .tableau th,
@@ -287,6 +289,7 @@ article figcaption {
   gap: 20px;
   position: relative;
   z-index: 1;
+  min-height: 100vh;
 }
 
 .galerie figure {
@@ -520,7 +523,7 @@ select:focus {
 /* Petit format */
 @media (max-width: 412px) {
   .pied {
-    min-height: auto;
+    min-height: 100vh;
     padding: 30px;
   }
 
